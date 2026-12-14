@@ -7,6 +7,8 @@ Cada pasta corresponde a uma aula da série e contém:
 - `prompt-copiar-colar.md` (versão pronta para colar diretamente no ChatGPT, Claude ou Gemini)
 - `evals/evals.json` (casos de teste TDD `RED → GREEN` validando LGPD, zero alucinação e supervisão humana)
 
+Além das aulas, incluímos a pasta [`skill-creator/`](./skill-creator/SKILL.md) para que os alunos possam criar, testar (`evals`) e evoluir suas próprias Skills personalizadas.
+
 ## Arquitetura Padrão das Skills (5 Blocos)
 1. **Papel e Autoridade**
 2. **Contexto da Empresa**
